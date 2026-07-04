@@ -1,5 +1,5 @@
 import React, { useState, useMemo } from "react";
-import { Trophy, Users, Calendar, Target, ArrowLeft, Shield, TrendingUp, MapPin, Zap, LucideIcon } from "lucide-react";
+import { Trophy, Users, Calendar, Target, ArrowLeft, Shield, TrendingUp, MapPin, Zap, type LucideIcon } from "lucide-react";
 
 /* ============================================================
    OKOUMÉ SPORT — maquette front-end (aucune vraie base de données)
